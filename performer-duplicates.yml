@@ -1,0 +1,14 @@
+name: Performer Duplicates
+description: Find performers entered twice and merge them after a full preview / Trouver les performers en double et les fusionner après un aperçu complet
+version: 0.1.0
+ui:
+  javascript:
+    - core.js
+    - performer-duplicates.js
+  css:
+    - performer-duplicates.css
+settings:
+  notSame:
+    displayName: Pairs set aside / Paires écartées
+    description: Filled by the page when you answer "Not the same person" (performer numbers). Clear it to see every pair again. / Rempli par la page quand vous répondez « Pas la même personne ». Videz-le pour tout revoir.
+    type: STRING
