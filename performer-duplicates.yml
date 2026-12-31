@@ -1,6 +1,7 @@
 name: Performer Duplicates
 description: Find performers entered twice and merge them after a full preview / Trouver les performers en double et les fusionner après un aperçu complet
 version: 0.1.0
+url: https://github.com/NewLouwa/StashPerformerDuplicates
 ui:
   javascript:
     - core.js

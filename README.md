@@ -3,6 +3,9 @@
 A page for [Stash](https://github.com/stashapp/stash) that finds performers entered twice and merges them after a full preview.
 [Français](#français)
 
+![List of pairs, with invented people](docs/list.png)
+![Preview before a merge](docs/preview.png)
+
 - Compares StashDB and ThePornDB (or any stash-box) records, links, names and aliases, then weighs birth date, country, gender and disambiguation.
 - Shows both photos side by side, and says why the pair is proposed and what speaks against it.
 - Before a merge: choose the record to keep, choose each value that differs, see what will be lost.
@@ -54,3 +57,7 @@ La page ne parle qu'à votre Stash. Rien n'est envoyé à StashDB, à ThePornDB 
 **Installation** (Stash 0.31 ou plus récent) : copiez `performer-duplicates.yml`, `core.js`, `performer-duplicates.js` et `performer-duplicates.css` dans un dossier `performer-duplicates` du dossier des plugins de Stash, puis **Paramètres > Plugins > Recharger les plugins** et actualisez la page. L'entrée **Doublons** apparaît dans le menu.
 
 **Stash ne sait pas annuler une fusion.** Dans le doute, faites d'abord une sauvegarde de la base. Les filtres enregistrés qui visent la fiche supprimée sont à corriger à la main.
+
+## License
+
+MIT
