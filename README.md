@@ -16,7 +16,11 @@ It only talks to your own Stash. Nothing is sent to StashDB, ThePornDB or anyone
 
 ## Install
 
-Needs Stash 0.31 or later. Copy `performer-duplicates.yml`, `core.js`, `performer-duplicates.js` and `performer-duplicates.css` into a `performer-duplicates` folder inside your Stash plugins folder, then **Settings > Plugins > Reload plugins** and refresh the page. A **Duplicates** entry appears in the menu.
+Needs Stash 0.31 or later.
+
+In Stash, open **Settings > Plugins > Available Plugins > Add Source**, give the address `https://newlouwa.github.io/Stash-Plugins/index.yml`, then pick **Performer Duplicates** and install it. Refresh the page: a **Duplicates** entry appears in the menu.
+
+By hand: copy `performer-duplicates.yml`, `core.js`, `performer-duplicates.js` and `performer-duplicates.css` into a `performer-duplicates` folder inside your Stash plugins folder, then **Settings > Plugins > Reload plugins** and refresh the page.
 
 ## How pairs are found
 
@@ -54,7 +58,9 @@ Une page pour Stash qui trouve les performers entrés deux fois et les fusionne 
 
 La page ne parle qu'à votre Stash. Rien n'est envoyé à StashDB, à ThePornDB ni ailleurs, et aucune reconnaissance de visage n'est utilisée.
 
-**Installation** (Stash 0.31 ou plus récent) : copiez `performer-duplicates.yml`, `core.js`, `performer-duplicates.js` et `performer-duplicates.css` dans un dossier `performer-duplicates` du dossier des plugins de Stash, puis **Paramètres > Plugins > Recharger les plugins** et actualisez la page. L'entrée **Doublons** apparaît dans le menu.
+**Installation** (Stash 0.31 ou plus récent) : dans Stash, ouvrez **Paramètres > Plugins > Plugins disponibles > Ajouter une source**, donnez l'adresse `https://newlouwa.github.io/Stash-Plugins/index.yml`, puis choisissez **Performer Duplicates** et installez-le. Actualisez la page : l'entrée **Doublons** apparaît dans le menu.
+
+À la main : copiez `performer-duplicates.yml`, `core.js`, `performer-duplicates.js` et `performer-duplicates.css` dans un dossier `performer-duplicates` du dossier des plugins de Stash, puis **Paramètres > Plugins > Recharger les plugins** et actualisez la page.
 
 **Stash ne sait pas annuler une fusion.** Dans le doute, faites d'abord une sauvegarde de la base. Les filtres enregistrés qui visent la fiche supprimée sont à corriger à la main.
 
